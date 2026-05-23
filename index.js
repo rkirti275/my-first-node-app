@@ -2,7 +2,7 @@ const http = require("http");
 
 const server = http.createServer((req, res) => {
   res.writeHead(200, { "Content-Type": "text/plain" });
-  res.end("<h1>UPDATING ON THE VERCEL SITE</h1>");
+  res.end("Kirti's First Node App");
 });
 
 server.listen(3000, () => {
